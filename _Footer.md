@@ -1,1 +1,1 @@
-©V-HOLD LLC and Vaughn S. Cordero
+©V-HOLD LLC and Vaughn S. Cordero. All Right Reserved.
