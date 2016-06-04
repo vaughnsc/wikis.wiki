@@ -1,1 +1,1 @@
-Welcome to the wikis wiki!
+Welcome to the V-HOLD wiki Home Page!
